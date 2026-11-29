@@ -157,6 +157,16 @@ window.BCA_KIT_PRESETS = [
     note: '20201ES86 增强型说明书的微孔板示例：25 µL 标准品或样品加 200 µL 工作液；九点梯度须自行配制，与 20200ES76 即用型不同。请核对所购批次说明书和实际浓度。'
   },
   {
+    id:'elabscience-k318', name:'Elabscience E-BC-K318-M：微孔板',
+    concentrations:[0,0.1,0.2,0.3,0.4,0.6,0.8,1], unit:'mg', standardTotal:20, sampleAliquot:20, sampleTotal:20, reagent:200, method:'linear',
+    source:'https://u2.elabscience.cn/Manual/biochemical/E-BC-K318-M3-Elabscience.pdf', note:'E-BC-K318-M 微孔板示例：20 µL 标准品或样品加 200 µL 工作液，标准品系列须自行配制；请核对实际条件。'
+  },
+  {
+    id:'coolaber-sk1070', name:'酷来博 Coolaber SK1070：微孔板',
+    concentrations:[0,0.025,0.05,0.1,0.2,0.3,0.4,0.5], unit:'mg', standardTotal:20, sampleAliquot:20, sampleTotal:20, reagent:200, method:'linear',
+    source:'https://www.coolaber.com/usr/17990/File/2024-3/203486269.pdf', note:'SK1070 微孔板示例：标准品补足至 20 µL，样品 20 µL，每孔工作液 200 µL；请核对实际条件。'
+  },
+  {
     id: 'custom',
     name: '其他试剂盒 / 完全自定义',
     concentrations: [0, 0.125, 0.25, 0.5, 1, 2], unit: 'mg',

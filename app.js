@@ -390,7 +390,7 @@
         Math.abs(other - x) > 1e-9 * Math.max(1, Math.abs(x), Math.abs(other));
     };
     var disorder = points.some(function (p, i) { return i > 0 && p.y <= points[i - 1].y; });
-    return { name: METHOD_NAMES[method], equation: equation, r2: 1 - residual / total,
+    return { name: METHOD_NAMES[method], coefficients: b, equation: equation, r2: 1 - residual / total,
       r2Evaluable: points.length > degree + 1, predict: predict, inverse: inverse,
       hasAlternative: hasAlternative, monotonic: monotonic, disorder: disorder };
   }
@@ -814,6 +814,7 @@
     if (data.format !== 'bca-platform-1') fail('无法识别数据备份格式。');
     return data;
   }
+  window.BCA_CURRENT_RESULT = function () { return state.result; };
   $('calculate').addEventListener('click', run);
   $('export').addEventListener('click', exportResults);
   $('save-project').addEventListener('click', saveProject);

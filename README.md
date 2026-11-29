@@ -49,6 +49,12 @@ Enter a name under **Save a reusable protocol** and choose **Save in this browse
 
 The listed X-BCA500 protocol adds 0, 5, 10, 15 and 20 µL of standard X directly, without topping up, and uses a 10 µL sample with 200 µL reagent. Its 0, 2.5, 5, 7.5 and 10 mg/mL axis values are equivalents for a 10 µL sample, not the stock concentration or the concentration in each standard well. The preset uses raw readings without blank subtraction and shows a 10 µL sample reference in place of a single standard volume. It enforces these conditions; the listed 5 or 20 µL sample variants are not implemented. Verify the actual assay and product instructions.
 
+## Loading buffer and reusable calibration curves
+
+The page includes two independent calculators. Loading preparation accepts a tab-separated sample name, original concentration (mg/mL), and available volume (µL). Choose either use the entire sample and add concentrated loading, or specify a common final protein concentration and final volume, including 1× loading. The calculator reports impossible mixtures rather than generating negative diluent volumes. Select RIPA, water or another compatible diluent according to the experiment.
+
+The curve module supports linear equations y = ax + b only. Paste duplicate sample readings in two rows, or select the named one-sample-per-row layout. Enter coefficients in mg/mL and processed absorbance, the standard bounds, blank handling, R² and sample pre-dilution, or load the most recent valid regular linear calculation. Save named curves locally in the same browser. Manually entered R² cannot be independently verified. Curve reuse across assays must be validated; new standards for each assay are recommended. This module does not handle special X-BCA protocols or top-up corrections.
+
 ## Included protocol examples
 
 All examples include a blank. Check the actual kit number, instructions, and standards prepared for the experiment.
@@ -60,6 +66,8 @@ All examples include a blank. Check the actual kit number, instructions, and sta
 | MeilunBio MA1610 | 0, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2 mg/mL | [MA1610 manual](https://meilunhelper.com/uploads/guide/MA1610.pdf); 20 µL + 200 µL, 480 nm, 5 min |
 | MeilunBio MA1611 | 0, 0.125, 0.25, 0.5, 1, 2, 5, 10 mg/mL | [MA1611 manual](https://meilunhelper.com/uploads/guide/MA1611.pdf); 10 µL + 200 µL, 480 nm, 5 min |
 | MeilunBio MA0082 | 0, 0.025, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2 mg/mL | [MA0082 manual](https://meilunhelper.com/uploads/guide/MA0082.pdf); 20 µL + 200 µL. Reconstituted stock concentrations vary by kit size; the stated good linear range is 0.05–1 mg/mL. |
+| Elabscience E-BC-K318-M | 0, 0.1, 0.2, 0.3, 0.4, 0.6, 0.8, 1 mg/mL | [Manufacturer manual](https://u2.elabscience.cn/Manual/biochemical/E-BC-K318-M3-Elabscience.pdf), 20 µL + 200 µL |
+| Coolaber SK1070 | 0, 0.025, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5 mg/mL | [Manufacturer manual](https://www.coolaber.com/usr/17990/File/2024-3/203486269.pdf), 20 µL + 200 µL |
 | Servicebio G2026-200T | 0, 0.025, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5 mg/mL | [G2026 product instructions](https://www.servicebio.com/goodsdetail?id=1825); standards topped up to 20 µL |
 | GLPBIO GK10009 | 0, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2 mg/mL | [GK10009 product information](https://www.glpbio.com/jp/bca-protein-assay-kit.html), 25 µL + 200 µL; product materials differ on claimed detection range |
 | Proteintech PK10026 | 0, 0.025, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2 mg/mL | [PK10026 product instructions](https://www.ptgcn.com/products/BCA-Protein-Assay-Kit-PK10026.htm), 20 µL + 200 µL; some official dilution tables disagree, verify prepared concentrations |
@@ -79,7 +87,7 @@ All examples include a blank. Check the actual kit number, instructions, and sta
 
 The project is a static website and does not require a build step.
 
-1. Extract the release archive. Upload the **contents** of the extracted folder to the repository root, rather than uploading the outer folder. The root should directly contain `index.html`, `styles.css`, `i18n.js`, `kits.js`, `app.js`, `README.md`, `LICENSE`, and `CITATION.cff`; the `tests` folder and project configuration files can be included alongside them. If the repository already contains an AGPL-3.0 license, review the existing file before replacing it.
+1. Extract the release archive. Upload the **contents** of the extracted folder to the repository root, rather than uploading the outer folder. The root should directly contain `index.html`, `styles.css`, `i18n.js`, `kits.js`, `app.js`, `modules.js`, `README.md`, `LICENSE`, and `CITATION.cff`; the `tests` folder and project configuration files can be included alongside them. If the repository already contains an AGPL-3.0 license, review the existing file before replacing it.
 2. In **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select the branch containing the files (usually `main`) and `/(root)`, then save.
 3. Wait for the deployment and use the URL shown in Pages settings. See the [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 

@@ -4,6 +4,10 @@
 
   // Chinese source strings are kept so old input formats and backups remain valid.
   var english = {
+    "Elabscience E-BC-K318-M：微孔板": "Elabscience E-BC-K318-M: microplate",
+    "酷来博 Coolaber SK1070：微孔板": "Coolaber SK1070: microplate",
+    "E-BC-K318-M 微孔板示例：20 µL 标准品或样品加 200 µL 工作液，标准品系列须自行配制；请核对实际条件。": "E-BC-K318-M microplate example: 20 µL standard or sample plus 200 µL reagent. Prepare the standard series and verify conditions.",
+    "SK1070 微孔板示例：标准品补足至 20 µL，样品 20 µL，每孔工作液 200 µL；请核对实际条件。": "SK1070 microplate example: top standards to 20 µL, use 20 µL sample and 200 µL reagent. Verify actual conditions.",
     "雅酶 Epizyme ZJ101：微孔板": "Epizyme ZJ101: microplate",
     "翌圣 Yeasen 20201ES86：增强型微孔板": "Yeasen 20201ES86: enhanced microplate",
     "ZJ101 微孔板示例：标准品须配制并补足至 20 µL，样品为 20 µL，每孔工作液 200 µL。标准梯度与 ZJ102 即用型不同，请按实际配制浓度填写。": "ZJ101 microplate example: prepare and top standards up to 20 µL; use 20 µL sample and 200 µL reagent per well. The standard series differs from ready-to-use ZJ102; enter the concentrations actually prepared.",
