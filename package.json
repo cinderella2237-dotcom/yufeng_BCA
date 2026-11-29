@@ -1,11 +1,11 @@
 {
   "name": "bca-protein-calculator",
-  "version": "1.3.1",
+  "version": "1.4.1",
   "private": true,
   "description": "Browser-local BCA protein assay calculator",
   "license": "AGPL-3.0-only",
   "scripts": {
-    "test": "node tests/smoke.cjs && node tests/i18n.cjs && node tests/protocols.cjs && node tests/modules.cjs"
+    "test": "node tests/smoke.cjs && node tests/i18n.cjs && node tests/protocols.cjs && node tests/workflow.cjs && node tests/loading-transfer.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1"

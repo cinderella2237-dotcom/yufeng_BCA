@@ -51,9 +51,9 @@ The listed X-BCA500 protocol adds 0, 5, 10, 15 and 20 µL of standard X directly
 
 ## Loading buffer and reusable calibration curves
 
-The page includes two independent calculators. Loading preparation accepts a tab-separated sample name, original concentration (mg/mL), and available volume (µL). Choose either use the entire sample and add concentrated loading, or specify a common final protein concentration and final volume, including 1× loading. The calculator reports impossible mixtures rather than generating negative diluent volumes. Select RIPA, water or another compatible diluent according to the experiment.
+Choose direct loading addition or normalize all samples to a common final protein concentration including 1× loading. Normalization retains each sample's entire initial volume. Load calculated original concentrations, then enter each sample name and initial volume (µL); leave the target blank for the highest feasible concentration. Direct loading addition supports one common volume or a separate volume for each sample. The application reports sample, loading, diluent, and final volumes. Enter a lower target when desired. Check pipetting precision and diluent compatibility.
 
-The curve module supports linear equations y = ax + b only. Paste duplicate sample readings in two rows, or select the named one-sample-per-row layout. Enter coefficients in mg/mL and processed absorbance, the standard bounds, blank handling, R² and sample pre-dilution, or load the most recent valid regular linear calculation. Save named curves locally in the same browser. Manually entered R² cannot be independently verified. Curve reuse across assays must be validated; new standards for each assay are recommended. This module does not handle special X-BCA protocols or top-up corrections.
+Under calibration curve source, select current standards or enter a linear equation y = ax + b (x in mg/mL, y is processed absorbance). Saved curves can be loaded in that input section; save a QC-passing linear curve next to its result. Manual or reused curves have no verifiable standard range or R²; the results must be reviewed and cross-assay reuse validated. Sample pre-dilution is applied. The reused-curve mode does not support top-up or special X-BCA volume conversions.
 
 ## Included protocol examples
 

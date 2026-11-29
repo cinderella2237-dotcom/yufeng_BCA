@@ -815,6 +815,7 @@
     return data;
   }
   window.BCA_CURRENT_RESULT = function () { return state.result; };
+  window.BCA_REUSE_SAMPLES = function () { var s = currentSettings(); return parseSamples($('samples').value, s.layout, validDilution(s.dilution, '统一设置'), positiveCount(s.sampleReps, '样品复孔数')).samples; };
   $('calculate').addEventListener('click', run);
   $('export').addEventListener('click', exportResults);
   $('save-project').addEventListener('click', saveProject);
