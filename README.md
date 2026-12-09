@@ -69,8 +69,8 @@ All examples include a blank. Check the actual kit number, instructions, and sta
 | Elabscience E-BC-K318-M | 0, 0.1, 0.2, 0.3, 0.4, 0.6, 0.8, 1 mg/mL | [Manufacturer manual](https://u2.elabscience.cn/Manual/biochemical/E-BC-K318-M3-Elabscience.pdf), 20 µL + 200 µL |
 | Coolaber SK1070 | 0, 0.025, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5 mg/mL | [Manufacturer manual](https://www.coolaber.com/usr/17990/File/2024-3/203486269.pdf), 20 µL + 200 µL |
 | LABLEAD B5002 | 0, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2 mg/mL | [Manufacturer product instructions](https://www.lablead.cn/p?product_id=8619), 20 µL + 200 µL; good linear range is stated as 20–1000 µg/mL. |
-| NCM WB6501 | Enter actual prepared standards | [Product instructions](https://www.baoxinbio.com.cn/product/64915.html) indicate 25 µL + 200 µL; concentrations could not be verified and are blank. |
-| SEVEN SW201 | Enter actual prepared standards and volumes | Product identification only: [SW201-02 listing](https://www.yfbzb.com/inviteBid/detail/20261204_653957647.html). Obtain and check the actual kit instructions. |
+| NCM WB6501 | 1, 0.5, 0.25, 0.125, 0.0625, 0.03125, 0 mg/mL | User-supplied WB6501 manual, A–G order; 25 µL + 200 µL. Check the actual order and batch. |
+| SEVEN SW201-02 | 0, 0.025, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2 mg/mL | User-supplied SW201-02 manual, version 25AM; 20 µL + 200 µL. Check your batch instructions. |
 | Servicebio G2026-200T | 0, 0.025, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5 mg/mL | [G2026 product instructions](https://www.servicebio.com/goodsdetail?id=1825); standards topped up to 20 µL |
 | GLPBIO GK10009 | 0, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2 mg/mL | [GK10009 product information](https://www.glpbio.com/jp/bca-protein-assay-kit.html), 25 µL + 200 µL; product materials differ on claimed detection range |
 | Proteintech PK10026 | 0, 0.025, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2 mg/mL | [PK10026 product instructions](https://www.ptgcn.com/products/BCA-Protein-Assay-Kit-PK10026.htm), 20 µL + 200 µL; some official dilution tables disagree, verify prepared concentrations |

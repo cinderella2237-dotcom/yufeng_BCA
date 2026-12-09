@@ -5,11 +5,11 @@
   // Chinese source strings are kept so old input formats and backups remain valid.
   var english = {
     "兰博利德 LABLEAD B5002：即用型微孔板": "LABLEAD B5002: ready-to-use microplate",
-    "新赛美 NCM WB6501：需填写梯度": "NCM WB6501: enter standard concentrations",
-    "赛文 SEVEN SW201：需填写实验条件": "SEVEN SW201: enter experimental conditions",
+    "新赛美 NCM WB6501：微孔板": "NCM WB6501: microplate",
+    "赛文 SEVEN SW201-02：即用型微孔板": "SEVEN SW201-02: ready-to-use microplate",
     "B5002 即用型八点微孔板示例：20 µL 标准品或样品加 200 µL 工作液。厂家标示较好线性范围为 20–1000 µg/mL，标准点最高为 2000 µg/mL；请核对实验条件。": "B5002 ready-to-use eight-point example: 20 µL standard or sample plus 200 µL reagent. The stated good linear range is 20–1000 µg/mL while the highest standard is 2000 µg/mL; verify your conditions.",
-    "WB6501 微孔板资料列出标准品或样品 25 µL、工作液 200 µL；标准梯度尚未核实，已留空。请按试剂盒说明书填写本次实际浓度。": "WB6501 microplate information specifies 25 µL standard or sample and 200 µL reagent. The standard concentrations have not been verified and are blank. Enter the actual values from your kit instructions.",
-    "SW201 的标准梯度及加样体积尚未核实，均留空。请按所购具体货号与批次说明书填写实际标准浓度和体积；该链接仅用于确认产品信息。": "The SW201 standard concentrations and volumes are unverified and left blank. Enter the actual values from the instructions for your product and batch; the link identifies the product only.",
+    "WB6501 按说明书 A–G 顺序列出七点，浓度从高到低，最后一列为空白；标准品或样品 25 µL 加工作液 200 µL。请按实际加样顺序粘贴并核对批次说明书。": "WB6501 follows the manual’s A–G order: seven standards from highest to lowest, with the blank last; use 25 µL standard or sample plus 200 µL reagent. Paste in the actual well order and check your batch instructions.",
+    "SW201-02 说明书版本 25AM：九个即用型标准点，标准品或样品 20 µL 加 200 µL 工作液。请核对所购批次与实际加样顺序。": "SW201-02 manual version 25AM: nine ready-to-use standards, with 20 µL standard or sample plus 200 µL reagent. Verify your batch and actual well order.",
     "Elabscience E-BC-K318-M：微孔板": "Elabscience E-BC-K318-M: microplate",
     "酷来博 Coolaber SK1070：微孔板": "Coolaber SK1070: microplate",
     "E-BC-K318-M 微孔板示例：20 µL 标准品或样品加 200 µL 工作液，标准品系列须自行配制；请核对实际条件。": "E-BC-K318-M microplate example: 20 µL standard or sample plus 200 µL reagent. Prepare the standard series and verify conditions.",

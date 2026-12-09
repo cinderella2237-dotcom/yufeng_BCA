@@ -11,6 +11,25 @@ window.BCA_KIT_PRESETS = [
     note: '六点、12.5 µL + 100 µL 为实验室自定义示例，不代表厂商验证方案；请按实际实验修改。'
   },
   {
+    id: 'lablead-b5002', name: '兰博利德 LABLEAD B5002：即用型微孔板',
+    concentrations: [0, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2], unit: 'mg',
+    standardTotal: 20, sampleAliquot: 20, sampleTotal: 20, reagent: 200, method: 'linear',
+    source: 'https://www.lablead.cn/p?product_id=8619',
+    note: 'B5002 即用型八点微孔板示例：20 µL 标准品或样品加 200 µL 工作液。厂家标示较好线性范围为 20–1000 µg/mL，标准点最高为 2000 µg/mL；请核对实验条件。'
+  },
+  {
+    id: 'ncm-wb6501', name: '新赛美 NCM WB6501：微孔板',
+    concentrations: [1, 0.5, 0.25, 0.125, 0.0625, 0.03125, 0], unit: 'mg', standardTotal: 25, sampleAliquot: 25, sampleTotal: 25, reagent: 200, method: 'linear',
+    source: 'https://www.baoxinbio.com.cn/product/64915.html',
+    note: 'WB6501 按说明书 A–G 顺序列出七点，浓度从高到低，最后一列为空白；标准品或样品 25 µL 加工作液 200 µL。请按实际加样顺序粘贴并核对批次说明书。'
+  },
+  {
+    id: 'seven-sw201', name: '赛文 SEVEN SW201-02：即用型微孔板',
+    concentrations: [0, 0.025, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2], unit: 'mg', standardTotal: 20, sampleAliquot: 20, sampleTotal: 20, reagent: 200, method: 'linear',
+    source: '',
+    note: 'SW201-02 说明书版本 25AM：九个即用型标准点，标准品或样品 20 µL 加 200 µL 工作液。请核对所购批次与实际加样顺序。'
+  },
+  {
     id: 'pierce-23225',
     name: 'Thermo Pierce BCA 23225/23227：微孔板',
     concentrations: [0, 0.025, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2], unit: 'mg',
@@ -165,25 +184,6 @@ window.BCA_KIT_PRESETS = [
     id:'coolaber-sk1070', name:'酷来博 Coolaber SK1070：微孔板',
     concentrations:[0,0.025,0.05,0.1,0.2,0.3,0.4,0.5], unit:'mg', standardTotal:20, sampleAliquot:20, sampleTotal:20, reagent:200, method:'linear',
     source:'https://www.coolaber.com/usr/17990/File/2024-3/203486269.pdf', note:'SK1070 微孔板示例：标准品补足至 20 µL，样品 20 µL，每孔工作液 200 µL；请核对实际条件。'
-  },
-  {
-    id: 'lablead-b5002', name: '兰博利德 LABLEAD B5002：即用型微孔板',
-    concentrations: [0, 0.125, 0.25, 0.5, 0.75, 1, 1.5, 2], unit: 'mg',
-    standardTotal: 20, sampleAliquot: 20, sampleTotal: 20, reagent: 200, method: 'linear',
-    source: 'https://www.lablead.cn/p?product_id=8619',
-    note: 'B5002 即用型八点微孔板示例：20 µL 标准品或样品加 200 µL 工作液。厂家标示较好线性范围为 20–1000 µg/mL，标准点最高为 2000 µg/mL；请核对实验条件。'
-  },
-  {
-    id: 'ncm-wb6501', name: '新赛美 NCM WB6501：需填写梯度',
-    concentrations: [], unit: 'mg', standardTotal: 25, sampleAliquot: 25, sampleTotal: 25, reagent: 200, method: 'linear',
-    source: 'https://www.baoxinbio.com.cn/product/64915.html',
-    note: 'WB6501 微孔板资料列出标准品或样品 25 µL、工作液 200 µL；标准梯度尚未核实，已留空。请按试剂盒说明书填写本次实际浓度。'
-  },
-  {
-    id: 'seven-sw201', name: '赛文 SEVEN SW201：需填写实验条件',
-    concentrations: [], unit: 'mg', standardTotal: '', sampleAliquot: '', sampleTotal: '', reagent: '', method: 'linear',
-    source: 'https://www.yfbzb.com/inviteBid/detail/20261204_653957647.html',
-    note: 'SW201 的标准梯度及加样体积尚未核实，均留空。请按所购具体货号与批次说明书填写实际标准浓度和体积；该链接仅用于确认产品信息。'
   },
   {
     id: 'custom',

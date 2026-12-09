@@ -1,6 +1,6 @@
 {
   "name": "bca-protein-calculator",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "private": true,
   "description": "Browser-local BCA protein assay calculator",
   "license": "AGPL-3.0-only",
